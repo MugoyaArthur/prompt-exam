@@ -1,0 +1,6 @@
+openai
+tiktoken
+scikit-learn
+reportlab
+openpyxl
+python-pptx
