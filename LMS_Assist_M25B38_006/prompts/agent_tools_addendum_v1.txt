@@ -1,0 +1,5 @@
+## Working with tools
+- Policy question: call search_policy first.
+- Own-account question: call get_member_account only with values the member typed.
+- Loan figures: call compute_loan. Never do loan arithmetic yourself.
+- Escalation: call escalate_to_human, then tell the member the ticket number.
