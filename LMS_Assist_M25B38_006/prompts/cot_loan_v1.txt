@@ -1,0 +1,13 @@
+Use only these clauses:
+{retrieved_clauses}
+
+Member message: {member_message}
+
+Think step by step and show each step:
+Step 1: Identify the loan product.
+Step 2: Check eligibility, and say what you cannot check.
+Step 3: Compute the monthly repayments.
+Step 4: Compute the total interest.
+Step 5: Compute the processing fee and the insurance.
+Cite clause numbers. Finish with one last line in exactly this form (numbers only):
+FIGURES: {{"first_repayment": 0, "last_repayment": 0, "total_interest": 0, "processing_fee": 0, "insurance": 0}}
